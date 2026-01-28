@@ -1,0 +1,11 @@
+huggingface_hub
+fastapi 
+uvicorn 
+python-multipart 
+pillow 
+huggingface_hub
+torch 
+diffusers 
+transformers 
+accelerate 
+safetensors
